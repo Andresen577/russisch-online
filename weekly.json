@@ -1,0 +1,36 @@
+{
+  "title": "Beispiel-Wochenpaket",
+  "week": "Startwoche",
+  "levels": [
+    {
+      "level": "A1",
+      "topic": "Begrüßung",
+      "summary": "Einfache Begrüßungen und Fragen zum Namen.",
+      "task": "Schreibe einen vierzeiligen Vorstellungsdialog."
+    },
+    {
+      "level": "A2",
+      "topic": "Reiseplanung",
+      "summary": "Wörter für Bahnhof, Fahrkarte und Abfahrt.",
+      "task": "Verfasse eine kurze Nachricht zu einer geplanten Zugreise."
+    },
+    {
+      "level": "B1",
+      "topic": "Beruf",
+      "summary": "Beschreibe Tätigkeiten und Erfahrungen.",
+      "task": "Schreibe einen kurzen Text über deinen Beruf."
+    },
+    {
+      "level": "B2",
+      "topic": "Medien und Gesellschaft",
+      "summary": "Unterscheide Fakten, Meinungen und Argumente.",
+      "task": "Schreibe eine begründete Stellungnahme zu sozialen Medien."
+    },
+    {
+      "level": "C1",
+      "topic": "Stil und Argumentation",
+      "summary": "Präzise Konnektoren und differenzierte Formulierungen.",
+      "task": "Schreibe einen argumentativen Absatz mit drei Konnektoren."
+    }
+  ]
+}
