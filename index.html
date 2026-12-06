@@ -6,6 +6,14 @@
   <title>РУССКИЙ ОНЛАЙН – Russisch lernen von A1 bis C1</title>
   <meta name="description" content="Kostenlose Russisch-Lernplattform: Lektionen, Lesen, Hören und Üben von A1 bis C1.">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .alpha-letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:.5rem;margin:.8rem 0 1.2rem}
+    .alpha-letter{background:#fff;border:1px solid #c7d2da;border-radius:8px;padding:.5rem;font-size:1.35rem;color:var(--dark);cursor:pointer}
+    .alpha-letter small{display:block;font-size:.68rem;color:var(--blue)}
+    .alpha-option{display:inline-block;background:var(--grey);border:2px solid transparent;border-radius:8px;padding:.45rem .8rem;margin:.2rem;cursor:pointer;font-size:1rem}
+    .alpha-option.sel{border-color:var(--blue)}
+    .alpha-course{margin-top:2rem}
+  </style>
 </head>
 <body>
 <header class="top">
@@ -46,5 +54,6 @@
   };
 </script>
 <script src="app.js"></script>
+<script src="alphabet-lessons.js"></script>
 </body>
 </html>

@@ -4,6 +4,7 @@ import json, re, sys, os
 
 CYR = re.compile(r"[а-яёА-ЯЁ]")
 LEVELS = ["a1", "a2", "b1", "b2", "c1"]
+ALPHABET = list("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -73,18 +74,74 @@ def validate_level(d, name="?"):
     return errs
 
 
+def validate_alphabet(data, lessons):
+    errs = []
+    letters = data.get("letters", [])
+    actual = [letter.get("up") for letter in letters if isinstance(letter, dict)]
+    if len(actual) != 33 or len(set(actual)) != 33 or set(actual) != set(ALPHABET):
+        errs.append("alphabet: erwartet werden genau die 33 russischen Buchstaben")
+    for index, letter in enumerate(letters):
+        where = f"alphabet/letter {index + 1}"
+        if not all(letter.get(key) for key in ("up", "lo", "tr", "hint", "word", "word_de")):
+            errs.append(f"{where}: unvollständige Buchstabeneinträge")
+    entries = lessons.get("lessons", [])
+    if len(entries) != 12:
+        errs.append(f"alphabet_lessons: erwartet werden 12 Lektionen, gefunden: {len(entries)}")
+    ids, covered = set(), set()
+    required_categories = {"Erkennen", "Aussprache", "Lesen", "Schreiben"}
+    for index, lesson in enumerate(entries):
+        where = f"alphabet_lessons/lesson {index + 1}"
+        for key in ("id", "title", "goal"):
+            if not lesson.get(key): errs.append(f"{where}: {key} fehlt")
+        lesson_id = lesson.get("id")
+        if lesson_id in ids: errs.append(f"{where}: doppelte id {lesson_id}")
+        ids.add(lesson_id)
+        lesson_letters = lesson.get("letters", [])
+        if not lesson_letters: errs.append(f"{where}: keine Buchstaben")
+        for char in lesson_letters:
+            if char not in ALPHABET: errs.append(f"{where}: unbekannter Buchstabe {char}")
+            covered.add(char)
+        exercises = lesson.get("exercises", [])
+        categories = {exercise.get("category") for exercise in exercises if isinstance(exercise, dict)}
+        if categories != required_categories:
+            errs.append(f"{where}: benötigt werden die Kategorien Erkennen, Aussprache, Lesen und Schreiben")
+        for exercise_index, exercise in enumerate(exercises):
+            ex_where = f"{where}/exercise {exercise_index + 1}"
+            if not isinstance(exercise, dict):
+                errs.append(f"{ex_where}: Übung ist kein Objekt"); continue
+            if not exercise.get("q"): errs.append(f"{ex_where}: Frage fehlt")
+            if exercise.get("type") == "mc":
+                options = exercise.get("options")
+                answer = exercise.get("answer")
+                if not isinstance(options, list) or len(options) < 2 or len(set(options)) != len(options):
+                    errs.append(f"{ex_where}: options ungültig")
+                elif not isinstance(answer, int) or not 0 <= answer < len(options):
+                    errs.append(f"{ex_where}: answer außerhalb der Optionen")
+            elif exercise.get("type") == "fill":
+                if not isinstance(exercise.get("answer"), str) or not exercise["answer"].strip():
+                    errs.append(f"{ex_where}: fill ohne answer")
+            else:
+                errs.append(f"{ex_where}: unbekannter Typ {exercise.get('type')}")
+    if covered != set(ALPHABET):
+        errs.append("alphabet_lessons: Lektionen decken nicht alle 33 Buchstaben ab")
+    return errs
+
+
 def main():
     errs = []
     for lv in LEVELS:
         p = os.path.join(ROOT, lv + ".json")
         try:
-            d = json.load(open(p, encoding="utf-8"))
+            with open(p, encoding="utf-8") as source: d = json.load(source)
         except Exception as e:
             errs.append(f"{lv}: {e}"); continue
         errs += validate_level(d, lv)
     for f in ("alphabet", "landeskunde"):
         try:
-            json.load(open(os.path.join(ROOT, f + ".json"), encoding="utf-8"))
+            with open(os.path.join(ROOT, f + ".json"), encoding="utf-8") as source: data = json.load(source)
+            if f == "alphabet":
+                with open(os.path.join(ROOT, "alphabet_lessons.json"), encoding="utf-8") as source: lessons = json.load(source)
+                errs += validate_alphabet(data, lessons)
         except Exception as e:
             errs.append(f"{f}: {e}")
     if errs:
