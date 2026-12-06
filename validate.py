@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Prüft alle Lerndaten in data/*.json. Exit-Code 1 bei Fehlern."""
-import json, re, sys, glob, os
+"""Prüft alle Lerndaten in *.json im Repository-Root. Exit-Code 1 bei Fehlern."""
+import json, re, sys, os
 
 CYR = re.compile(r"[а-яёА-ЯЁ]")
 LEVELS = ["a1", "a2", "b1", "b2", "c1"]
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
 def check_ex(ex, where, ids, errs):
@@ -76,7 +76,7 @@ def validate_level(d, name="?"):
 def main():
     errs = []
     for lv in LEVELS:
-        p = os.path.join(ROOT, "data", lv + ".json")
+        p = os.path.join(ROOT, lv + ".json")
         try:
             d = json.load(open(p, encoding="utf-8"))
         except Exception as e:
@@ -84,7 +84,7 @@ def main():
         errs += validate_level(d, lv)
     for f in ("alphabet", "landeskunde"):
         try:
-            json.load(open(os.path.join(ROOT, "data", f + ".json"), encoding="utf-8"))
+            json.load(open(os.path.join(ROOT, f + ".json"), encoding="utf-8"))
         except Exception as e:
             errs.append(f"{f}: {e}")
     if errs:

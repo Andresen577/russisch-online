@@ -4,7 +4,7 @@
 Umgebungsvariablen:
   GEMINI_API_KEY  (Pflicht)  – kostenloser Schlüssel aus Google AI Studio
   GEMINI_MODEL    (optional) – Standard: gemini-2.5-flash
-Aufruf:  python scripts/generate.py [a1 a2 ...]
+Aufruf:  python generate.py [a1 a2 ...]
 """
 import json, os, sys, time, datetime, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -96,7 +96,7 @@ def review(lv, c):
 
 
 def generate_level(lv):
-    path = os.path.join(ROOT, "data", lv + ".json")
+    path = os.path.join(ROOT, lv + ".json")
     d = json.load(open(path, encoding="utf-8"))
     plan = json.load(open(os.path.join(os.path.dirname(__file__), "plan.json"), encoding="utf-8"))[lv]
     topic = plan[len(d.get("lessons", [])) % len(plan)]
@@ -133,7 +133,7 @@ def generate_level(lv):
 
 
 def generate_landeskunde():
-    path = os.path.join(ROOT, "data", "landeskunde.json")
+    path = os.path.join(ROOT, "landeskunde.json")
     d = json.load(open(path, encoding="utf-8"))
     titles = "; ".join(a["title"] for a in d.get("articles", []))
     lvl = ["A2", "B1", "B2", "C1"][len(d.get("articles", [])) % 4]
