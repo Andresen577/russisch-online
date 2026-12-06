@@ -1,45 +1,2033 @@
 {
-"level":"a2",
-"lessons":[
-{"id":"a2-l01","title":"Вчера и сегодня","title_de":"Die Vergangenheit",
-"goals":["über Vergangenes sprechen","das Präteritum bilden"],
-"vocab":[
-{"ru":"вчера","tr":"wtschirá","de":"gestern","topic":"Zeit"},
-{"ru":"сегодня","tr":"sewódnja","de":"heute","topic":"Zeit"},
-{"ru":"завтра","tr":"záwtra","de":"morgen","topic":"Zeit"},
-{"ru":"ходить","tr":"chadít","de":"gehen","topic":"Verben"},
-{"ru":"работать","tr":"rabótat","de":"arbeiten","topic":"Verben"},
-{"ru":"читать","tr":"tschitát","de":"lesen","topic":"Verben"}],
-"grammar":{"title":"Das Präteritum","text":"Man nimmt den Infinitiv, streicht -ть und hängt -л (männlich), -ла (weiblich), -ло (sächlich) oder -ли (Plural) an.","examples":[{"ru":"Он работал вчера.","de":"Er hat gestern gearbeitet."},{"ru":"Она читала книгу.","de":"Sie las ein Buch."},{"ru":"Мы работали дома.","de":"Wir arbeiteten zu Hause."}]},
-"dialog":[{"who":"Ира","ru":"Что ты делал вчера?","de":"Was hast du gestern gemacht?"},{"who":"Антон","ru":"Я работал, а вечером читал книгу.","de":"Ich habe gearbeitet und abends ein Buch gelesen."}],
-"exercises":[
-{"id":"a2-l01-e1","type":"fill","q":"Ergänze (männlich): Он ___ вчера. (работать)","answer":"работал"},
-{"id":"a2-l01-e2","type":"fill","q":"Ergänze (weiblich): Она ___ книгу. (читать)","answer":"читала"}]}
-],
-"reading":[
-{"id":"a2-r01","title":"Поездка в Санкт-Петербург","type":"Reisebericht",
-"text_ru":"В прошлом году я ездил в Санкт-Петербург. Мы жили в маленькой гостинице у реки. Каждый день мы гуляли по городу и ходили в музеи. Эрмитаж мне очень понравился. Я хочу поехать туда ещё раз.",
-"text_de":"Im letzten Jahr bin ich nach Sankt Petersburg gefahren. Wir wohnten in einem kleinen Hotel am Fluss. Jeden Tag spazierten wir durch die Stadt und gingen in Museen. Die Eremitage hat mir sehr gefallen. Ich möchte noch einmal dorthin fahren.",
-"questions":[
-{"id":"a2-r01-q1","type":"mc","q":"Wo wohnten sie?","options":["in einem Hotel am Fluss","bei Freunden","in einer Ferienwohnung"],"answer":0},
-{"id":"a2-r01-q2","type":"mc","q":"Was hat dem Erzähler besonders gefallen?","options":["das Hotel","die Eremitage","das Essen"],"answer":1}]}
-],
-"listening":[
-{"id":"a2-h01","title":"На вокзале","type":"Dialog","lines":[{"who":"Пассажир","ru":"Скажите, когда отправляется поезд в Москву?","de":"Sagen Sie, wann fährt der Zug nach Moskau ab?"},{"who":"Кассир","ru":"Поезд отправляется в десять часов вечера.","de":"Der Zug fährt um zehn Uhr abends ab."},{"who":"Пассажир","ru":"Один билет, пожалуйста.","de":"Eine Fahrkarte, bitte."}],
-"questions":[
-{"id":"a2-h01-q1","type":"mc","q":"Wann fährt der Zug?","options":["um 10 Uhr morgens","um 10 Uhr abends","um 9 Uhr abends"],"answer":1}]}
-],
-"vocab":[
-{"ru":"билет","tr":"bilét","de":"Fahrkarte","topic":"Reisen"},
-{"ru":"поезд","tr":"póist","de":"Zug","topic":"Reisen"},
-{"ru":"вокзал","tr":"wakzál","de":"Bahnhof","topic":"Reisen"},
-{"ru":"гостиница","tr":"gastínitza","de":"Hotel","topic":"Reisen"},
-{"ru":"магазин","tr":"magasín","de":"Geschäft","topic":"Einkaufen"},
-{"ru":"здоровье","tr":"sdaróvje","de":"Gesundheit","topic":"Gesundheit"},
-{"ru":"болеть","tr":"balét","de":"krank sein / wehtun","topic":"Gesundheit"},
-{"ru":"отдыхать","tr":"atdychát","de":"sich erholen","topic":"Freizeit"}],
-"exercises":[
-{"id":"a2-u01","type":"mc","q":"Was bedeutet „вокзал“?","options":["Flughafen","Bahnhof","Hafen"],"answer":1},
-{"id":"a2-u02","type":"fill","q":"Übersetze: „Fahrkarte“","answer":"билет"},
-{"id":"a2-u03","type":"mc","q":"Was bedeutet „отдыхать“?","options":["arbeiten","sich erholen","lernen"],"answer":1}]
+ "level": "a2",
+ "lessons": [
+  {
+   "id": "a2-l01",
+   "title": "Вчера и сегодня",
+   "title_de": "Die Vergangenheit",
+   "goals": [
+    "über Vergangenes sprechen",
+    "das Präteritum bilden"
+   ],
+   "vocab": [
+    {
+     "ru": "вчера",
+     "tr": "wtschirá",
+     "de": "gestern",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "сегодня",
+     "tr": "sewódnja",
+     "de": "heute",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "завтра",
+     "tr": "záwtra",
+     "de": "morgen",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "ходить",
+     "tr": "chadít",
+     "de": "gehen",
+     "topic": "Verben"
+    },
+    {
+     "ru": "работать",
+     "tr": "rabótat",
+     "de": "arbeiten",
+     "topic": "Verben"
+    },
+    {
+     "ru": "читать",
+     "tr": "tschitát",
+     "de": "lesen",
+     "topic": "Verben"
+    }
+   ],
+   "grammar": {
+    "title": "Das Präteritum",
+    "text": "Man nimmt den Infinitiv, streicht -ть und hängt -л (männlich), -ла (weiblich), -ло (sächlich) oder -ли (Plural) an.",
+    "examples": [
+     {
+      "ru": "Он работал вчера.",
+      "de": "Er hat gestern gearbeitet."
+     },
+     {
+      "ru": "Она читала книгу.",
+      "de": "Sie las ein Buch."
+     },
+     {
+      "ru": "Мы работали дома.",
+      "de": "Wir arbeiteten zu Hause."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Ира",
+     "ru": "Что ты делал вчера?",
+     "de": "Was hast du gestern gemacht?"
+    },
+    {
+     "who": "Антон",
+     "ru": "Я работал, а вечером читал книгу.",
+     "de": "Ich habe gearbeitet und abends ein Buch gelesen."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l01-e1",
+     "type": "fill",
+     "q": "Ergänze (männlich): Он ___ вчера. (работать)",
+     "answer": "работал"
+    },
+    {
+     "id": "a2-l01-e2",
+     "type": "fill",
+     "q": "Ergänze (weiblich): Она ___ книгу. (читать)",
+     "answer": "читала"
+    }
+   ]
+  },
+  {
+   "id": "a2-l02",
+   "title": "Путешествие",
+   "title_de": "Reisen: Flug und Gepäck",
+   "goals": [
+    "über Reisen sprechen",
+    "am Flughafen zurechtkommen",
+    "Bewegungsverben benutzen"
+   ],
+   "vocab": [
+    {
+     "ru": "паспорт",
+     "tr": "pásport",
+     "de": "Reisepass",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "чемодан",
+     "tr": "tschemadán",
+     "de": "Koffer",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "самолёт",
+     "tr": "samaljót",
+     "de": "Flugzeug",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "аэропорт",
+     "tr": "aeropórt",
+     "de": "Flughafen",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "отпуск",
+     "tr": "ótpusk",
+     "de": "Urlaub",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "море",
+     "tr": "mórje",
+     "de": "Meer",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "лететь",
+     "tr": "letjét",
+     "de": "fliegen",
+     "topic": "Reisen"
+    },
+    {
+     "ru": "путешествовать",
+     "tr": "putjeschéstwawat",
+     "de": "reisen",
+     "topic": "Reisen"
+    }
+   ],
+   "grammar": {
+    "title": "Bewegungsverb „лететь“ und Städte",
+    "text": "лететь: я лечу, ты летишь, он летит, мы летим, вы летите, они летят. Mit Zielen benutzt man в + Akkusativ: в Москву, в Берлин, в Италию.",
+    "examples": [
+     {
+      "ru": "Я лечу в Москву.",
+      "de": "Ich fliege nach Moskau."
+     },
+     {
+      "ru": "Мы летим в отпуск.",
+      "de": "Wir fliegen in den Urlaub."
+     },
+     {
+      "ru": "Самолёт летит в Берлин.",
+      "de": "Das Flugzeug fliegt nach Berlin."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Служащий",
+     "ru": "Ваш паспорт, пожалуйста.",
+     "de": "Ihren Pass, bitte."
+    },
+    {
+     "who": "Пассажир",
+     "ru": "Пожалуйста. Я лечу в Москву.",
+     "de": "Bitte sehr. Ich fliege nach Moskau."
+    },
+    {
+     "who": "Служащий",
+     "ru": "Ваш чемодан тяжёлый. Нужно заплатить.",
+     "de": "Ihr Koffer ist schwer. Sie müssen zahlen."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l02-e1",
+     "type": "mc",
+     "q": "Was bedeutet „чемодан“?",
+     "options": [
+      "Koffer",
+      "Pass",
+      "Ticket"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "a2-l02-e2",
+     "type": "fill",
+     "q": "Ergänze: Я ___ в Москву. (лететь)",
+     "answer": "лечу"
+    },
+    {
+     "id": "a2-l02-e3",
+     "type": "mc",
+     "q": "Was bedeutet „отпуск“?",
+     "options": [
+      "Arbeit",
+      "Urlaub",
+      "Reise"
+     ],
+     "answer": 1
+    }
+   ],
+   "homework": [
+    "Beschreibe eine Reise in fünf Sätzen."
+   ]
+  },
+  {
+   "id": "a2-l03",
+   "title": "В гостинице",
+   "title_de": "Im Hotel",
+   "goals": [
+    "ein Zimmer buchen",
+    "nach Frühstück und Etage fragen",
+    "„man darf/muss“ ausdrücken"
+   ],
+   "vocab": [
+    {
+     "ru": "номер",
+     "tr": "nómer",
+     "de": "Hotelzimmer",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "ключ",
+     "tr": "kljutsch",
+     "de": "Schlüssel",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "завтрак",
+     "tr": "záwtrak",
+     "de": "Frühstück",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "этаж",
+     "tr": "etásch",
+     "de": "Stockwerk",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "забронировать",
+     "tr": "sabranirówat",
+     "de": "buchen, reservieren",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "двухместный номер",
+     "tr": "dwuchmjéstnyj nómer",
+     "de": "Doppelzimmer",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "карта",
+     "tr": "kárta",
+     "de": "Karte",
+     "topic": "Hotel"
+    },
+    {
+     "ru": "можно",
+     "tr": "móschna",
+     "de": "man darf / man kann",
+     "topic": "Hotel"
+    }
+   ],
+   "grammar": {
+    "title": "можно, нужно, нельзя",
+    "text": "Diese Wörter stehen vor einem Infinitiv: можно – man darf, нужно – man muss, нельзя – man darf nicht. Die Person steht im Dativ: Мне нужно – ich muss.",
+    "examples": [
+     {
+      "ru": "Можно оплатить картой?",
+      "de": "Kann man mit Karte zahlen?"
+     },
+     {
+      "ru": "Мне нужно показать паспорт.",
+      "de": "Ich muss den Pass zeigen."
+     },
+     {
+      "ru": "Здесь нельзя курить.",
+      "de": "Hier darf man nicht rauchen."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Гость",
+     "ru": "Здравствуйте! Я хочу забронировать двухместный номер.",
+     "de": "Guten Tag! Ich möchte ein Doppelzimmer buchen."
+    },
+    {
+     "who": "Администратор",
+     "ru": "Хорошо. Завтрак включён. Ваш номер на третьем этаже.",
+     "de": "Gut. Das Frühstück ist inklusive. Ihr Zimmer ist im dritten Stock."
+    },
+    {
+     "who": "Гость",
+     "ru": "Спасибо. Можно оплатить картой?",
+     "de": "Danke. Kann man mit Karte bezahlen?"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l03-e1",
+     "type": "mc",
+     "q": "Was bedeutet „ключ“?",
+     "options": [
+      "Zimmer",
+      "Schlüssel",
+      "Frühstück"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "a2-l03-e2",
+     "type": "mc",
+     "q": "Was bedeutet „нельзя“?",
+     "options": [
+      "man darf",
+      "man muss",
+      "man darf nicht"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "a2-l03-e3",
+     "type": "fill",
+     "q": "Ergänze: ___ оплатить картой? (kann man)",
+     "answer": "можно"
+    }
+   ],
+   "homework": [
+    "Spiele eine Hotelbuchung mit einem Partner."
+   ]
+  },
+  {
+   "id": "a2-l04",
+   "title": "Покупки",
+   "title_de": "Einkaufen und Kleidung",
+   "goals": [
+    "Größen und Preise besprechen",
+    "Vergleiche bilden"
+   ],
+   "vocab": [
+    {
+     "ru": "размер",
+     "tr": "razmér",
+     "de": "Größe",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "примерить",
+     "tr": "primérit",
+     "de": "anprobieren",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "дорого",
+     "tr": "dóraga",
+     "de": "teuer",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "дёшево",
+     "tr": "djóscheva",
+     "de": "billig",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "скидка",
+     "tr": "skítka",
+     "de": "Rabatt",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "касса",
+     "tr": "kássa",
+     "de": "Kasse",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "больше",
+     "tr": "bólsche",
+     "de": "größer / mehr",
+     "topic": "Einkaufen"
+    },
+    {
+     "ru": "меньше",
+     "tr": "mjénsche",
+     "de": "kleiner / weniger",
+     "topic": "Einkaufen"
+    }
+   ],
+   "grammar": {
+    "title": "Der Komparativ",
+    "text": "Viele Adjektive haben eine feste Vergleichsform: дорогой – дороже, дешёвый – дешевле, большой – больше, маленький – меньше. Verglichen wird mit „чем“: Эта куртка дороже, чем та.",
+    "examples": [
+     {
+      "ru": "Эта куртка дороже.",
+      "de": "Diese Jacke ist teurer."
+     },
+     {
+      "ru": "Эта рубашка дешевле, чем та.",
+      "de": "Dieses Hemd ist billiger als jenes."
+     },
+     {
+      "ru": "Мне нужен размер больше.",
+      "de": "Ich brauche eine größere Größe."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Клиент",
+     "ru": "Можно примерить эту куртку?",
+     "de": "Kann ich diese Jacke anprobieren?"
+    },
+    {
+     "who": "Продавец",
+     "ru": "Конечно. Какой у вас размер?",
+     "de": "Natürlich. Welche Größe haben Sie?"
+    },
+    {
+     "who": "Клиент",
+     "ru": "Мне нужен размер больше. И есть ли скидка?",
+     "de": "Ich brauche eine größere Größe. Und gibt es einen Rabatt?"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l04-e1",
+     "type": "mc",
+     "q": "Was bedeutet „скидка“?",
+     "options": [
+      "Rabatt",
+      "Kasse",
+      "Größe"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "a2-l04-e2",
+     "type": "fill",
+     "q": "Bilde den Komparativ: дорогой → ___",
+     "answer": "дороже"
+    },
+    {
+     "id": "a2-l04-e3",
+     "type": "fill",
+     "q": "Bilde den Komparativ: дешёвый → ___",
+     "answer": "дешевле"
+    }
+   ],
+   "homework": [
+    "Vergleiche drei Kleidungsstücke mit дороже/дешевле."
+   ]
+  },
+  {
+   "id": "a2-l05",
+   "title": "Здоровье",
+   "title_de": "Gesundheit und Ratschläge",
+   "goals": [
+    "Krankheitssymptome nennen",
+    "Ratschläge verstehen und geben"
+   ],
+   "vocab": [
+    {
+     "ru": "таблетка",
+     "tr": "tablétka",
+     "de": "Tablette",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "рецепт",
+     "tr": "retsépt",
+     "de": "Rezept",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "простуда",
+     "tr": "prastúda",
+     "de": "Erkältung",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "кашель",
+     "tr": "káschel",
+     "de": "Husten",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "насморк",
+     "tr": "násmork",
+     "de": "Schnupfen",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "лекарство",
+     "tr": "lekárstwa",
+     "de": "Medikament",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "принимать",
+     "tr": "prinimát",
+     "de": "einnehmen",
+     "topic": "Gesundheit"
+    },
+    {
+     "ru": "отдыхать",
+     "tr": "atdychát",
+     "de": "sich ausruhen",
+     "topic": "Gesundheit"
+    }
+   ],
+   "grammar": {
+    "title": "Der Imperativ",
+    "text": "Für Ratschläge bildet man den Imperativ: für „Sie/ihr“ hängt man -ите oder -йте an: пейте, отдыхайте, принимайте. Für „du“ gilt -й oder -и: пей, отдыхай.",
+    "examples": [
+     {
+      "ru": "Пейте больше воды.",
+      "de": "Trinken Sie mehr Wasser."
+     },
+     {
+      "ru": "Отдыхайте дома.",
+      "de": "Ruhen Sie sich zu Hause aus."
+     },
+     {
+      "ru": "Принимайте таблетки два раза в день.",
+      "de": "Nehmen Sie die Tabletten zweimal täglich."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Врач",
+     "ru": "У вас простуда. Вот рецепт.",
+     "de": "Sie haben eine Erkältung. Hier ist das Rezept."
+    },
+    {
+     "who": "Пациент",
+     "ru": "Как принимать лекарство?",
+     "de": "Wie soll ich das Medikament einnehmen?"
+    },
+    {
+     "who": "Врач",
+     "ru": "Принимайте таблетки два раза в день и отдыхайте.",
+     "de": "Nehmen Sie die Tabletten zweimal täglich und ruhen Sie sich aus."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l05-e1",
+     "type": "mc",
+     "q": "Was bedeutet „кашель“?",
+     "options": [
+      "Schnupfen",
+      "Husten",
+      "Fieber"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "a2-l05-e2",
+     "type": "fill",
+     "q": "Imperativ (Sie): ___ воду! (пить)",
+     "answer": "пейте"
+    },
+    {
+     "id": "a2-l05-e3",
+     "type": "mc",
+     "q": "Was bedeutet „рецепт“?",
+     "options": [
+      "Rezept",
+      "Apotheke",
+      "Tablette"
+     ],
+     "answer": 0
+    }
+   ],
+   "homework": [
+    "Gib einem Freund mit Erkältung fünf Ratschläge."
+   ]
+  },
+  {
+   "id": "a2-l06",
+   "title": "Спорт и хобби",
+   "title_de": "Sport und Häufigkeit",
+   "goals": [
+    "über Sport sprechen",
+    "Häufigkeit ausdrücken"
+   ],
+   "vocab": [
+    {
+     "ru": "спорт",
+     "tr": "sport",
+     "de": "Sport",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "тренировка",
+     "tr": "trenirófka",
+     "de": "Training",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "бегать",
+     "tr": "bjégat",
+     "de": "laufen, joggen",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "спортзал",
+     "tr": "sportsál",
+     "de": "Fitnessstudio",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "команда",
+     "tr": "kamánda",
+     "de": "Mannschaft",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "часто",
+     "tr": "tschásta",
+     "de": "oft",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "иногда",
+     "tr": "inagdá",
+     "de": "manchmal",
+     "topic": "Freizeit"
+    },
+    {
+     "ru": "никогда",
+     "tr": "nikagdá",
+     "de": "nie",
+     "topic": "Freizeit"
+    }
+   ],
+   "grammar": {
+    "title": "Häufigkeit und Verneinung",
+    "text": "Häufigkeitswörter: всегда (immer), часто, иногда, редко (selten), никогда (nie). Bei „никогда“ steht im Satz immer zusätzlich „не“: Я никогда не бегаю.",
+    "examples": [
+     {
+      "ru": "Я часто бегаю утром.",
+      "de": "Ich jogge oft morgens."
+     },
+     {
+      "ru": "Он иногда ходит в спортзал.",
+      "de": "Er geht manchmal ins Fitnessstudio."
+     },
+     {
+      "ru": "Она никогда не смотрит матчи.",
+      "de": "Sie schaut nie Spiele."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Артём",
+     "ru": "Ты часто занимаешься спортом?",
+     "de": "Treibst du oft Sport?"
+    },
+    {
+     "who": "Вера",
+     "ru": "Да, я бегаю три раза в неделю.",
+     "de": "Ja, ich jogge dreimal pro Woche."
+    },
+    {
+     "who": "Артём",
+     "ru": "А я иногда хожу в спортзал.",
+     "de": "Und ich gehe manchmal ins Fitnessstudio."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l06-e1",
+     "type": "mc",
+     "q": "Was bedeutet „никогда“?",
+     "options": [
+      "immer",
+      "nie",
+      "manchmal"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "a2-l06-e2",
+     "type": "fill",
+     "q": "Ergänze: Я никогда ___ бегаю. (nicht)",
+     "answer": "не"
+    },
+    {
+     "id": "a2-l06-e3",
+     "type": "mc",
+     "q": "Was bedeutet „часто“?",
+     "options": [
+      "selten",
+      "oft",
+      "jetzt"
+     ],
+     "answer": 1
+    }
+   ],
+   "homework": [
+    "Schreibe auf, wie oft du welchen Sport machst."
+   ]
+  },
+  {
+   "id": "a2-l07",
+   "title": "Планы на будущее",
+   "title_de": "Das Futur",
+   "goals": [
+    "Pläne ausdrücken",
+    "das zusammengesetzte Futur bilden"
+   ],
+   "vocab": [
+    {
+     "ru": "будущее",
+     "tr": "búduschtschaje",
+     "de": "Zukunft",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "планировать",
+     "tr": "planirówat",
+     "de": "planen",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "следующий",
+     "tr": "sljédujuschtschij",
+     "de": "nächster",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "на следующей неделе",
+     "tr": "na sljédujuschtschej nedjélje",
+     "de": "nächste Woche",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "скоро",
+     "tr": "skóra",
+     "de": "bald",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "потом",
+     "tr": "patóm",
+     "de": "dann, danach",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "когда",
+     "tr": "kagdá",
+     "de": "wann / wenn",
+     "topic": "Zeit"
+    },
+    {
+     "ru": "планы",
+     "tr": "plány",
+     "de": "Pläne",
+     "topic": "Zeit"
+    }
+   ],
+   "grammar": {
+    "title": "Das zusammengesetzte Futur",
+    "text": "Bei unvollendeten Verben bildet man das Futur mit „быть“ und dem Infinitiv: я буду, ты будешь, он будет, мы будем, вы будете, они будут + Infinitiv.",
+    "examples": [
+     {
+      "ru": "Завтра я буду работать.",
+      "de": "Morgen werde ich arbeiten."
+     },
+     {
+      "ru": "На следующей неделе мы будем отдыхать.",
+      "de": "Nächste Woche werden wir uns erholen."
+     },
+     {
+      "ru": "Они будут дома в восемь.",
+      "de": "Sie werden um acht zu Hause sein."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Оля",
+     "ru": "Какие у тебя планы на следующую неделю?",
+     "de": "Welche Pläne hast du für nächste Woche?"
+    },
+    {
+     "who": "Паша",
+     "ru": "Я буду работать, а в субботу буду отдыхать.",
+     "de": "Ich werde arbeiten, und am Samstag werde ich mich erholen."
+    },
+    {
+     "who": "Оля",
+     "ru": "Скоро будет отпуск!",
+     "de": "Bald ist Urlaub!"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l07-e1",
+     "type": "fill",
+     "q": "Ergänze: Завтра я ___ работать. (werde)",
+     "answer": "буду"
+    },
+    {
+     "id": "a2-l07-e2",
+     "type": "fill",
+     "q": "Ergänze: Мы ___ читать. (werden)",
+     "answer": "будем"
+    },
+    {
+     "id": "a2-l07-e3",
+     "type": "mc",
+     "q": "Was bedeutet „скоро“?",
+     "options": [
+      "bald",
+      "gestern",
+      "immer"
+     ],
+     "answer": 0
+    }
+   ],
+   "homework": [
+    "Schreibe deine Pläne für nächste Woche mit „буду“."
+   ]
+  },
+  {
+   "id": "a2-l08",
+   "title": "Родительный падеж",
+   "title_de": "Der Genitiv",
+   "goals": [
+    "Besitz ausdrücken",
+    "„nicht haben“ mit нет sagen"
+   ],
+   "vocab": [
+    {
+     "ru": "время",
+     "tr": "wrjémja",
+     "de": "Zeit",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "деньги",
+     "tr": "djénji",
+     "de": "Geld",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "сумка",
+     "tr": "súmka",
+     "de": "Tasche",
+     "topic": "Familie"
+    },
+    {
+     "ru": "подруга",
+     "tr": "padrúga",
+     "de": "Freundin",
+     "topic": "Familie"
+    },
+    {
+     "ru": "сын",
+     "tr": "syn",
+     "de": "Sohn",
+     "topic": "Familie"
+    },
+    {
+     "ru": "дочь",
+     "tr": "dotsch",
+     "de": "Tochter",
+     "topic": "Familie"
+    },
+    {
+     "ru": "муж",
+     "tr": "musch",
+     "de": "Ehemann",
+     "topic": "Familie"
+    },
+    {
+     "ru": "жена",
+     "tr": "schená",
+     "de": "Ehefrau",
+     "topic": "Familie"
+    }
+   ],
+   "grammar": {
+    "title": "Genitiv Singular",
+    "text": "Männlich: Konsonant + -а (брат – брата). Weiblich: -а wird zu -ы, -я zu -и (сестра – сестры). Sächlich: -о wird zu -а. Der Genitiv zeigt Besitz und steht nach „нет“: книга брата, сумка сестры, нет времени.",
+    "examples": [
+     {
+      "ru": "Это книга брата.",
+      "de": "Das ist das Buch des Bruders."
+     },
+     {
+      "ru": "Это сумка сестры.",
+      "de": "Das ist die Tasche der Schwester."
+     },
+     {
+      "ru": "У меня нет времени.",
+      "de": "Ich habe keine Zeit."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Лена",
+     "ru": "Чья это сумка?",
+     "de": "Wessen Tasche ist das?"
+    },
+    {
+     "who": "Маша",
+     "ru": "Это сумка моей подруги.",
+     "de": "Das ist die Tasche meiner Freundin."
+    },
+    {
+     "who": "Лена",
+     "ru": "А у тебя есть время завтра?",
+     "de": "Und hast du morgen Zeit?"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l08-e1",
+     "type": "fill",
+     "q": "Genitiv: Это книга ___ . (брат)",
+     "answer": "брата"
+    },
+    {
+     "id": "a2-l08-e2",
+     "type": "fill",
+     "q": "Genitiv: Это сумка ___ . (сестра)",
+     "answer": "сестры"
+    },
+    {
+     "id": "a2-l08-e3",
+     "type": "mc",
+     "q": "Welcher Fall steht nach „нет“?",
+     "options": [
+      "Nominativ",
+      "Genitiv",
+      "Akkusativ"
+     ],
+     "answer": 1
+    }
+   ],
+   "homework": [
+    "Schreibe fünf Sätze über Besitz in deiner Familie."
+   ]
+  },
+  {
+   "id": "a2-l09",
+   "title": "Дательный падеж",
+   "title_de": "Der Dativ: Gefallen und Helfen",
+   "goals": [
+    "Gefallen ausdrücken",
+    "jemandem helfen oder schenken"
+   ],
+   "vocab": [
+    {
+     "ru": "нравиться",
+     "tr": "nrawítsa",
+     "de": "gefallen",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "помогать",
+     "tr": "pamagát",
+     "de": "helfen",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "дарить",
+     "tr": "darít",
+     "de": "schenken",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "подарок",
+     "tr": "padárak",
+     "de": "Geschenk",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "цветы",
+     "tr": "zwjetý",
+     "de": "Blumen",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "мне",
+     "tr": "mnje",
+     "de": "mir",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "тебе",
+     "tr": "tebjé",
+     "de": "dir",
+     "topic": "Grammatik"
+    },
+    {
+     "ru": "ему",
+     "tr": "jemú",
+     "de": "ihm",
+     "topic": "Grammatik"
+    }
+   ],
+   "grammar": {
+    "title": "Dativ der Pronomen",
+    "text": "я – мне, ты – тебе, он – ему, она – ей, мы – нам, вы – вам, они – им. „Нравиться“ funktioniert so: Мне нравится – mir gefällt. Auch nach помогать und дарить steht der Dativ.",
+    "examples": [
+     {
+      "ru": "Мне нравится этот город.",
+      "de": "Mir gefällt diese Stadt."
+     },
+     {
+      "ru": "Я помогаю другу.",
+      "de": "Ich helfe einem Freund."
+     },
+     {
+      "ru": "Он дарит ей цветы.",
+      "de": "Er schenkt ihr Blumen."
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Игорь",
+     "ru": "Тебе нравится этот подарок?",
+     "de": "Gefällt dir dieses Geschenk?"
+    },
+    {
+     "who": "Нина",
+     "ru": "Да, очень! Спасибо!",
+     "de": "Ja, sehr! Danke!"
+    },
+    {
+     "who": "Игорь",
+     "ru": "Я рад. Могу тебе помочь?",
+     "de": "Das freut mich. Kann ich dir helfen?"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l09-e1",
+     "type": "fill",
+     "q": "Ergänze: ___ нравится этот город. (mir)",
+     "answer": "мне"
+    },
+    {
+     "id": "a2-l09-e2",
+     "type": "fill",
+     "q": "Ergänze: Он дарит ___ цветы. (ihr)",
+     "answer": "ей"
+    },
+    {
+     "id": "a2-l09-e3",
+     "type": "mc",
+     "q": "Was bedeutet „помогать“?",
+     "options": [
+      "helfen",
+      "schenken",
+      "gefallen"
+     ],
+     "answer": 0
+    }
+   ],
+   "homework": [
+    "Schreibe, was dir an deiner Stadt gefällt."
+   ]
+  },
+  {
+   "id": "a2-l10",
+   "title": "Приглашение",
+   "title_de": "Einladungen und Feste",
+   "goals": [
+    "jemanden einladen",
+    "zu- oder absagen",
+    "gratulieren"
+   ],
+   "vocab": [
+    {
+     "ru": "приглашать",
+     "tr": "priglaschát",
+     "de": "einladen",
+     "topic": "Feste"
+    },
+    {
+     "ru": "день рождения",
+     "tr": "djen roschdénija",
+     "de": "Geburtstag",
+     "topic": "Feste"
+    },
+    {
+     "ru": "праздник",
+     "tr": "práslnik",
+     "de": "Fest, Feiertag",
+     "topic": "Feste"
+    },
+    {
+     "ru": "гость",
+     "tr": "gost",
+     "de": "Gast",
+     "topic": "Feste"
+    },
+    {
+     "ru": "торт",
+     "tr": "tort",
+     "de": "Torte",
+     "topic": "Feste"
+    },
+    {
+     "ru": "поздравлять",
+     "tr": "pasdrawlját",
+     "de": "gratulieren",
+     "topic": "Feste"
+    },
+    {
+     "ru": "С днём рождения!",
+     "tr": "s dnjóm roschdénija",
+     "de": "Alles Gute zum Geburtstag!",
+     "topic": "Feste"
+    },
+    {
+     "ru": "с удовольствием",
+     "tr": "s udawólstwijem",
+     "de": "sehr gern",
+     "topic": "Feste"
+    }
+   ],
+   "grammar": {
+    "title": "Einladen und Zusagen",
+    "text": "„Приглашать“ steht mit dem Akkusativ der Person und „на“ für das Fest: Я приглашаю тебя на день рождения. Zusage: Я приду (ich komme). Absage: Я не смогу прийти (ich kann nicht kommen).",
+    "examples": [
+     {
+      "ru": "Я приглашаю вас на ужин.",
+      "de": "Ich lade Sie zum Abendessen ein."
+     },
+     {
+      "ru": "Спасибо, я с удовольствием приду.",
+      "de": "Danke, ich komme sehr gern."
+     },
+     {
+      "ru": "Поздравляю тебя с днём рождения!",
+      "de": "Ich gratuliere dir zum Geburtstag!"
+     }
+    ]
+   },
+   "dialog": [
+    {
+     "who": "Аня",
+     "ru": "Я приглашаю тебя на день рождения в субботу.",
+     "de": "Ich lade dich am Samstag zu meinem Geburtstag ein."
+    },
+    {
+     "who": "Макс",
+     "ru": "Спасибо! Я с удовольствием приду.",
+     "de": "Danke! Ich komme sehr gern."
+    },
+    {
+     "who": "Аня",
+     "ru": "Отлично! Будет торт и музыка.",
+     "de": "Toll! Es gibt Torte und Musik."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "a2-l10-e1",
+     "type": "mc",
+     "q": "Was bedeutet „праздник“?",
+     "options": [
+      "Fest",
+      "Torte",
+      "Gast"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "a2-l10-e2",
+     "type": "fill",
+     "q": "Ergänze: Я ___ тебя на день рождения. (einladen, 1. Pers.)",
+     "answer": "приглашаю"
+    },
+    {
+     "id": "a2-l10-e3",
+     "type": "mc",
+     "q": "Wie sagt man „Alles Gute zum Geburtstag!“?",
+     "options": [
+      "С днём рождения!",
+      "Приятного аппетита!",
+      "До свидания!"
+     ],
+     "answer": 0
+    }
+   ],
+   "homework": [
+    "Schreibe eine Einladung zu einer Feier in vier Sätzen."
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "a2-r01",
+   "title": "Поездка в Санкт-Петербург",
+   "type": "Reisebericht",
+   "text_ru": "В прошлом году я ездил в Санкт-Петербург. Мы жили в маленькой гостинице у реки. Каждый день мы гуляли по городу и ходили в музеи. Эрмитаж мне очень понравился. Я хочу поехать туда ещё раз.",
+   "text_de": "Im letzten Jahr bin ich nach Sankt Petersburg gefahren. Wir wohnten in einem kleinen Hotel am Fluss. Jeden Tag spazierten wir durch die Stadt und gingen in Museen. Die Eremitage hat mir sehr gefallen. Ich möchte noch einmal dorthin fahren.",
+   "questions": [
+    {
+     "id": "a2-r01-q1",
+     "type": "mc",
+     "q": "Wo wohnten sie?",
+     "options": [
+      "in einem Hotel am Fluss",
+      "bei Freunden",
+      "in einer Ferienwohnung"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "a2-r01-q2",
+     "type": "mc",
+     "q": "Was hat dem Erzähler besonders gefallen?",
+     "options": [
+      "das Hotel",
+      "die Eremitage",
+      "das Essen"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a2-r02",
+   "title": "В аэропорту",
+   "type": "Kurztext",
+   "text_ru": "Сегодня я лечу в Москву. В аэропорту я показываю паспорт и сдаю чемодан. Потом я иду к выходу номер двенадцать. Самолёт вылетает в десять часов. Я очень рад: у меня будет отпуск!",
+   "text_de": "Heute fliege ich nach Moskau. Am Flughafen zeige ich meinen Pass und gebe meinen Koffer ab. Dann gehe ich zum Ausgang Nummer zwölf. Das Flugzeug fliegt um zehn Uhr ab. Ich freue mich sehr: Ich habe Urlaub!",
+   "questions": [
+    {
+     "id": "a2-r02-q1",
+     "type": "mc",
+     "q": "Wohin fliegt die Person?",
+     "options": [
+      "nach Moskau",
+      "nach Berlin",
+      "nach Sotschi"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "a2-r02-q2",
+     "type": "mc",
+     "q": "Um wie viel Uhr fliegt das Flugzeug?",
+     "options": [
+      "um 9 Uhr",
+      "um 10 Uhr",
+      "um 12 Uhr"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a2-r03",
+   "title": "Здоровый образ жизни",
+   "type": "Sachtext",
+   "text_ru": "Чтобы быть здоровым, нужно часто двигаться и правильно питаться. Врачи советуют бегать или гулять каждый день. Также важно пить много воды и спать не меньше семи часов. Никогда не забывайте об отдыхе!",
+   "text_de": "Um gesund zu sein, muss man sich oft bewegen und sich richtig ernähren. Ärzte raten, jeden Tag zu joggen oder spazieren zu gehen. Außerdem ist es wichtig, viel Wasser zu trinken und mindestens sieben Stunden zu schlafen. Vergessen Sie nie die Erholung!",
+   "questions": [
+    {
+     "id": "a2-r03-q1",
+     "type": "mc",
+     "q": "Wie viele Stunden Schlaf werden empfohlen?",
+     "options": [
+      "mindestens 5",
+      "mindestens 7",
+      "mindestens 9"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "a2-r03-q2",
+     "type": "mc",
+     "q": "Was raten Ärzte?",
+     "options": [
+      "täglich joggen oder spazieren gehen",
+      "nur ruhen",
+      "viel Kaffee trinken"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "a2-h01",
+   "title": "На вокзале",
+   "type": "Dialog",
+   "lines": [
+    {
+     "who": "Пассажир",
+     "ru": "Скажите, когда отправляется поезд в Москву?",
+     "de": "Sagen Sie, wann fährt der Zug nach Moskau ab?"
+    },
+    {
+     "who": "Кассир",
+     "ru": "Поезд отправляется в десять часов вечера.",
+     "de": "Der Zug fährt um zehn Uhr abends ab."
+    },
+    {
+     "who": "Пассажир",
+     "ru": "Один билет, пожалуйста.",
+     "de": "Eine Fahrkarte, bitte."
+    }
+   ],
+   "questions": [
+    {
+     "id": "a2-h01-q1",
+     "type": "mc",
+     "q": "Wann fährt der Zug?",
+     "options": [
+      "um 10 Uhr morgens",
+      "um 10 Uhr abends",
+      "um 9 Uhr abends"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a2-h02",
+   "title": "В гостинице",
+   "type": "Dialog",
+   "lines": [
+    {
+     "who": "Гость",
+     "ru": "Здравствуйте! Я хочу забронировать двухместный номер.",
+     "de": "Guten Tag! Ich möchte ein Doppelzimmer buchen."
+    },
+    {
+     "who": "Администратор",
+     "ru": "Хорошо. Завтрак включён. Ваш номер на третьем этаже.",
+     "de": "Gut. Das Frühstück ist inklusive. Ihr Zimmer ist im dritten Stock."
+    },
+    {
+     "who": "Гость",
+     "ru": "Спасибо. Можно оплатить картой?",
+     "de": "Danke. Kann man mit Karte bezahlen?"
+    }
+   ],
+   "questions": [
+    {
+     "id": "a2-h02-q1",
+     "type": "mc",
+     "q": "Welches Zimmer möchte der Gast?",
+     "options": [
+      "Einzelzimmer",
+      "Doppelzimmer",
+      "Suite"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "a2-h02-q2",
+     "type": "mc",
+     "q": "Auf welcher Etage ist das Zimmer?",
+     "options": [
+      "erste",
+      "zweite",
+      "dritte"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "a2-h03",
+   "title": "Приглашение на день рождения",
+   "type": "Dialog",
+   "lines": [
+    {
+     "who": "Аня",
+     "ru": "Я приглашаю тебя на день рождения в субботу.",
+     "de": "Ich lade dich am Samstag zu meinem Geburtstag ein."
+    },
+    {
+     "who": "Макс",
+     "ru": "Спасибо! Я с удовольствием приду.",
+     "de": "Danke! Ich komme sehr gern."
+    },
+    {
+     "who": "Аня",
+     "ru": "Отлично! Будет торт и музыка.",
+     "de": "Toll! Es gibt Torte und Musik."
+    }
+   ],
+   "questions": [
+    {
+     "id": "a2-h03-q1",
+     "type": "mc",
+     "q": "Wann ist die Feier?",
+     "options": [
+      "am Freitag",
+      "am Samstag",
+      "am Sonntag"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "a2-h03-q2",
+     "type": "mc",
+     "q": "Was gibt es auf der Feier?",
+     "options": [
+      "Torte und Musik",
+      "nur Tee",
+      "ein Konzert"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "ru": "билет",
+   "tr": "bilét",
+   "de": "Fahrkarte",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "поезд",
+   "tr": "póist",
+   "de": "Zug",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "вокзал",
+   "tr": "wakzál",
+   "de": "Bahnhof",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "гостиница",
+   "tr": "gastínitza",
+   "de": "Hotel",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "магазин",
+   "tr": "magasín",
+   "de": "Geschäft",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "здоровье",
+   "tr": "sdaróvje",
+   "de": "Gesundheit",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "болеть",
+   "tr": "balét",
+   "de": "krank sein / wehtun",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "отдыхать",
+   "tr": "atdychát",
+   "de": "sich erholen",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "вчера",
+   "tr": "wtschirá",
+   "de": "gestern",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "сегодня",
+   "tr": "sewódnja",
+   "de": "heute",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "завтра",
+   "tr": "záwtra",
+   "de": "morgen",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "ходить",
+   "tr": "chadít",
+   "de": "gehen",
+   "topic": "Verben"
+  },
+  {
+   "ru": "работать",
+   "tr": "rabótat",
+   "de": "arbeiten",
+   "topic": "Verben"
+  },
+  {
+   "ru": "читать",
+   "tr": "tschitát",
+   "de": "lesen",
+   "topic": "Verben"
+  },
+  {
+   "ru": "паспорт",
+   "tr": "pásport",
+   "de": "Reisepass",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "чемодан",
+   "tr": "tschemadán",
+   "de": "Koffer",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "самолёт",
+   "tr": "samaljót",
+   "de": "Flugzeug",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "аэропорт",
+   "tr": "aeropórt",
+   "de": "Flughafen",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "отпуск",
+   "tr": "ótpusk",
+   "de": "Urlaub",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "море",
+   "tr": "mórje",
+   "de": "Meer",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "лететь",
+   "tr": "letjét",
+   "de": "fliegen",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "путешествовать",
+   "tr": "putjeschéstwawat",
+   "de": "reisen",
+   "topic": "Reisen"
+  },
+  {
+   "ru": "номер",
+   "tr": "nómer",
+   "de": "Hotelzimmer",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "ключ",
+   "tr": "kljutsch",
+   "de": "Schlüssel",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "завтрак",
+   "tr": "záwtrak",
+   "de": "Frühstück",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "этаж",
+   "tr": "etásch",
+   "de": "Stockwerk",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "забронировать",
+   "tr": "sabranirówat",
+   "de": "buchen, reservieren",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "двухместный номер",
+   "tr": "dwuchmjéstnyj nómer",
+   "de": "Doppelzimmer",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "карта",
+   "tr": "kárta",
+   "de": "Karte",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "можно",
+   "tr": "móschna",
+   "de": "man darf / man kann",
+   "topic": "Hotel"
+  },
+  {
+   "ru": "размер",
+   "tr": "razmér",
+   "de": "Größe",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "примерить",
+   "tr": "primérit",
+   "de": "anprobieren",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "дорого",
+   "tr": "dóraga",
+   "de": "teuer",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "дёшево",
+   "tr": "djóscheva",
+   "de": "billig",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "скидка",
+   "tr": "skítka",
+   "de": "Rabatt",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "касса",
+   "tr": "kássa",
+   "de": "Kasse",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "больше",
+   "tr": "bólsche",
+   "de": "größer / mehr",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "меньше",
+   "tr": "mjénsche",
+   "de": "kleiner / weniger",
+   "topic": "Einkaufen"
+  },
+  {
+   "ru": "таблетка",
+   "tr": "tablétka",
+   "de": "Tablette",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "рецепт",
+   "tr": "retsépt",
+   "de": "Rezept",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "простуда",
+   "tr": "prastúda",
+   "de": "Erkältung",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "кашель",
+   "tr": "káschel",
+   "de": "Husten",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "насморк",
+   "tr": "násmork",
+   "de": "Schnupfen",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "лекарство",
+   "tr": "lekárstwa",
+   "de": "Medikament",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "принимать",
+   "tr": "prinimát",
+   "de": "einnehmen",
+   "topic": "Gesundheit"
+  },
+  {
+   "ru": "спорт",
+   "tr": "sport",
+   "de": "Sport",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "тренировка",
+   "tr": "trenirófka",
+   "de": "Training",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "бегать",
+   "tr": "bjégat",
+   "de": "laufen, joggen",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "спортзал",
+   "tr": "sportsál",
+   "de": "Fitnessstudio",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "команда",
+   "tr": "kamánda",
+   "de": "Mannschaft",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "часто",
+   "tr": "tschásta",
+   "de": "oft",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "иногда",
+   "tr": "inagdá",
+   "de": "manchmal",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "никогда",
+   "tr": "nikagdá",
+   "de": "nie",
+   "topic": "Freizeit"
+  },
+  {
+   "ru": "будущее",
+   "tr": "búduschtschaje",
+   "de": "Zukunft",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "планировать",
+   "tr": "planirówat",
+   "de": "planen",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "следующий",
+   "tr": "sljédujuschtschij",
+   "de": "nächster",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "на следующей неделе",
+   "tr": "na sljédujuschtschej nedjélje",
+   "de": "nächste Woche",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "скоро",
+   "tr": "skóra",
+   "de": "bald",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "потом",
+   "tr": "patóm",
+   "de": "dann, danach",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "когда",
+   "tr": "kagdá",
+   "de": "wann / wenn",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "планы",
+   "tr": "plány",
+   "de": "Pläne",
+   "topic": "Zeit"
+  },
+  {
+   "ru": "время",
+   "tr": "wrjémja",
+   "de": "Zeit",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "деньги",
+   "tr": "djénji",
+   "de": "Geld",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "сумка",
+   "tr": "súmka",
+   "de": "Tasche",
+   "topic": "Familie"
+  },
+  {
+   "ru": "подруга",
+   "tr": "padrúga",
+   "de": "Freundin",
+   "topic": "Familie"
+  },
+  {
+   "ru": "сын",
+   "tr": "syn",
+   "de": "Sohn",
+   "topic": "Familie"
+  },
+  {
+   "ru": "дочь",
+   "tr": "dotsch",
+   "de": "Tochter",
+   "topic": "Familie"
+  },
+  {
+   "ru": "муж",
+   "tr": "musch",
+   "de": "Ehemann",
+   "topic": "Familie"
+  },
+  {
+   "ru": "жена",
+   "tr": "schená",
+   "de": "Ehefrau",
+   "topic": "Familie"
+  },
+  {
+   "ru": "нравиться",
+   "tr": "nrawítsa",
+   "de": "gefallen",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "помогать",
+   "tr": "pamagát",
+   "de": "helfen",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "дарить",
+   "tr": "darít",
+   "de": "schenken",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "подарок",
+   "tr": "padárak",
+   "de": "Geschenk",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "цветы",
+   "tr": "zwjetý",
+   "de": "Blumen",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "мне",
+   "tr": "mnje",
+   "de": "mir",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "тебе",
+   "tr": "tebjé",
+   "de": "dir",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "ему",
+   "tr": "jemú",
+   "de": "ihm",
+   "topic": "Grammatik"
+  },
+  {
+   "ru": "приглашать",
+   "tr": "priglaschát",
+   "de": "einladen",
+   "topic": "Feste"
+  },
+  {
+   "ru": "день рождения",
+   "tr": "djen roschdénija",
+   "de": "Geburtstag",
+   "topic": "Feste"
+  },
+  {
+   "ru": "праздник",
+   "tr": "práslnik",
+   "de": "Fest, Feiertag",
+   "topic": "Feste"
+  },
+  {
+   "ru": "гость",
+   "tr": "gost",
+   "de": "Gast",
+   "topic": "Feste"
+  },
+  {
+   "ru": "торт",
+   "tr": "tort",
+   "de": "Torte",
+   "topic": "Feste"
+  },
+  {
+   "ru": "поздравлять",
+   "tr": "pasdrawlját",
+   "de": "gratulieren",
+   "topic": "Feste"
+  },
+  {
+   "ru": "С днём рождения!",
+   "tr": "s dnjóm roschdénija",
+   "de": "Alles Gute zum Geburtstag!",
+   "topic": "Feste"
+  },
+  {
+   "ru": "с удовольствием",
+   "tr": "s udawólstwijem",
+   "de": "sehr gern",
+   "topic": "Feste"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-u01",
+   "type": "mc",
+   "q": "Was bedeutet „вокзал“?",
+   "options": [
+    "Flughafen",
+    "Bahnhof",
+    "Hafen"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a2-u02",
+   "type": "fill",
+   "q": "Übersetze: „Fahrkarte“",
+   "answer": "билет"
+  },
+  {
+   "id": "a2-u03",
+   "type": "mc",
+   "q": "Was bedeutet „отдыхать“?",
+   "options": [
+    "arbeiten",
+    "sich erholen",
+    "lernen"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a2-u04",
+   "type": "mc",
+   "q": "Was bedeutet „самолёт“?",
+   "options": [
+    "Flugzeug",
+    "Zug",
+    "Bus"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2-u05",
+   "type": "fill",
+   "q": "Imperativ (Sie): ___ дома! (отдыхать)",
+   "answer": "отдыхайте"
+  },
+  {
+   "id": "a2-u06",
+   "type": "mc",
+   "q": "Was bedeutet „дёшево“?",
+   "options": [
+    "teuer",
+    "billig",
+    "groß"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a2-u07",
+   "type": "fill",
+   "q": "Ergänze: Мы ___ работать завтра. (werden)",
+   "answer": "будем"
+  },
+  {
+   "id": "a2-u08",
+   "type": "mc",
+   "q": "Welcher Satz bedeutet „Mir gefällt es“?",
+   "options": [
+    "Мне нравится",
+    "Я нравлюсь",
+    "Мы нравимся"
+   ],
+   "answer": 0
+  }
+ ]
 }
