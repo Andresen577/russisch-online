@@ -1,0 +1,42 @@
+{
+"level":"b1",
+"lessons":[
+{"id":"b1-l01","title":"Моё мнение","title_de":"Meinungen ausdrücken",
+"goals":["Meinungen äußern","zustimmen und widersprechen"],
+"vocab":[
+{"ru":"по-моему","tr":"pa-majemú","de":"meiner Meinung nach","topic":"Meinung"},
+{"ru":"я считаю, что…","tr":"ja schtschitájú schto","de":"ich finde, dass …","topic":"Meinung"},
+{"ru":"я согласен","tr":"ja saglásen","de":"ich stimme zu","topic":"Meinung"},
+{"ru":"я не согласен","tr":"ja ni saglásen","de":"ich stimme nicht zu","topic":"Meinung"},
+{"ru":"с одной стороны","tr":"s adnój staranój","de":"einerseits","topic":"Meinung"},
+{"ru":"с другой стороны","tr":"s drugój staranój","de":"andererseits","topic":"Meinung"}],
+"grammar":{"title":"Nebensätze mit „что“ und „потому что“","text":"„Что“ leitet einen Inhaltssatz ein (dass), „потому что“ einen Begründungssatz (weil). Vor beiden steht im Russischen immer ein Komma.","examples":[{"ru":"Я считаю, что это важно.","de":"Ich finde, dass das wichtig ist."},{"ru":"Я работаю дома, потому что это удобно.","de":"Ich arbeite zu Hause, weil es bequem ist."}]},
+"dialog":[{"who":"Ольга","ru":"Как ты думаешь, нужно ли работать дома?","de":"Was denkst du, sollte man zu Hause arbeiten?"},{"who":"Сергей","ru":"По-моему, это удобно, но с другой стороны, не хватает общения.","de":"Meiner Meinung nach ist es bequem, aber andererseits fehlt der Austausch."}],
+"exercises":[
+{"id":"b1-l01-e1","type":"mc","q":"Was bedeutet „с другой стороны“?","options":["einerseits","andererseits","deshalb"],"answer":1},
+{"id":"b1-l01-e2","type":"fill","q":"Ergänze: Я считаю, ___ это важно. (dass)","answer":"что"}]}
+],
+"reading":[
+{"id":"b1-r01","title":"Работа из дома","type":"Sachtext",
+"text_ru":"В последние годы всё больше людей работают из дома. Это экономит время на дорогу и позволяет лучше планировать день. Однако многие жалуются на одиночество и трудности с границей между работой и личной жизнью. Поэтому компании часто предлагают гибридный формат.",
+"text_de":"In den letzten Jahren arbeiten immer mehr Menschen von zu Hause. Das spart Zeit für den Weg und erlaubt eine bessere Tagesplanung. Viele klagen jedoch über Einsamkeit und Schwierigkeiten, Arbeit und Privatleben zu trennen. Deshalb bieten Firmen oft ein hybrides Modell an.",
+"questions":[
+{"id":"b1-r01-q1","type":"mc","q":"Welcher Vorteil wird genannt?","options":["höheres Gehalt","Zeitersparnis beim Weg","mehr Urlaub"],"answer":1},
+{"id":"b1-r01-q2","type":"mc","q":"Was bieten Firmen oft an?","options":["ein hybrides Modell","nur Büroarbeit","nur Heimarbeit"],"answer":0}]}
+],
+"listening":[
+{"id":"b1-h01","title":"Радио: прогноз погоды","type":"Nachricht","lines":[{"who":"Диктор","ru":"Завтра в Москве будет облачно. Температура от плюс пяти до плюс восьми градусов. Во второй половине дня возможен дождь.","de":"Morgen wird es in Moskau bewölkt. Die Temperatur liegt zwischen plus fünf und plus acht Grad. Am Nachmittag ist Regen möglich."}],
+"questions":[
+{"id":"b1-h01-q1","type":"mc","q":"Wie ist das Wetter morgen in Moskau?","options":["sonnig","bewölkt","schneereich"],"answer":1}]}
+],
+"vocab":[
+{"ru":"образование","tr":"abrasawánije","de":"Bildung","topic":"Ausbildung"},
+{"ru":"профессия","tr":"prafjésija","de":"Beruf","topic":"Beruf"},
+{"ru":"окружающая среда","tr":"akruschájuschtschaja sredá","de":"Umwelt","topic":"Umwelt"},
+{"ru":"общество","tr":"óbschtschestwa","de":"Gesellschaft","topic":"Gesellschaft"},
+{"ru":"СМИ","tr":"es-em-í","de":"Medien","topic":"Medien"},
+{"ru":"предлагать","tr":"predlagát","de":"vorschlagen","topic":"Verben"}],
+"exercises":[
+{"id":"b1-u01","type":"mc","q":"Was bedeutet „окружающая среда“?","options":["Umwelt","Gesellschaft","Bildung"],"answer":0},
+{"id":"b1-u02","type":"fill","q":"Übersetze: „Beruf“","answer":"профессия"}]
+}

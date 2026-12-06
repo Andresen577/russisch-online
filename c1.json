@@ -1,0 +1,41 @@
+{
+"level":"c1",
+"lessons":[
+{"id":"c1-l01","title":"Стилистика","title_de":"Stilregister und idiomatische Wendungen",
+"goals":["Stilebenen unterscheiden","Idiome passend einsetzen"],
+"vocab":[
+{"ru":"дело в шляпе","tr":"djéla w schljápje","de":"die Sache ist geritzt","topic":"Idiome"},
+{"ru":"ни свет ни заря","tr":"ni swjet ni sarjá","de":"in aller Herrgottsfrühe","topic":"Idiome"},
+{"ru":"бить баклуши","tr":"bit baklúschi","de":"faulenzen","topic":"Idiome"},
+{"ru":"как снег на голову","tr":"kak snjek na gólawu","de":"völlig unerwartet","topic":"Idiome"},
+{"ru":"книжный стиль","tr":"knischnyj stil","de":"Buchstil","topic":"Stilistik"},
+{"ru":"разговорная речь","tr":"sagawórnaja rjetsch","de":"gesprochene Sprache","topic":"Stilistik"}],
+"grammar":{"title":"Stilebenen","text":"Das Russische unterscheidet deutlich zwischen Buchstil (книжный), neutralem Stil und Umgangssprache (разговорный). Ein Synonympaar wie „приобрести“ (erwerben, gehoben) und „купить“ (kaufen, neutral) zeigt den Unterschied.","examples":[{"ru":"Он приобрёл квартиру.","de":"Er erwarb eine Wohnung. (gehoben)"},{"ru":"Он купил квартиру.","de":"Er hat eine Wohnung gekauft. (neutral)"}]},
+"dialog":[{"who":"Коллега","ru":"Ты вчера пришёл ни свет ни заря!","de":"Du bist gestern in aller Herrgottsfrühe gekommen!"},{"who":"Иван","ru":"Да, нужно было закончить проект — теперь дело в шляпе.","de":"Ja, ich musste das Projekt beenden – jetzt ist die Sache geritzt."}],
+"exercises":[
+{"id":"c1-l01-e1","type":"mc","q":"Was bedeutet „бить баклуши“?","options":["hart arbeiten","faulenzen","spät kommen"],"answer":1},
+{"id":"c1-l01-e2","type":"mc","q":"Welches Verb ist gehobener Stil?","options":["купить","приобрести"],"answer":1}]}
+],
+"reading":[
+{"id":"c1-r01","title":"Язык и общество","type":"Essay",
+"text_ru":"Язык не только отражает общественные процессы, но и активно их формирует. Заимствования, появляющиеся в повседневной речи, нередко вызывают споры о сохранении языковой нормы. Лингвисты, однако, подчёркивают, что живой язык неизбежно развивается и что его границы определяются не запретами, а практикой носителей.",
+"text_de":"Sprache spiegelt nicht nur gesellschaftliche Prozesse wider, sondern prägt sie auch aktiv. Entlehnungen im Alltag lösen oft Debatten über die Bewahrung der Sprachnorm aus. Linguisten betonen jedoch, dass eine lebendige Sprache sich zwangsläufig entwickelt und ihre Grenzen nicht durch Verbote, sondern durch die Praxis der Sprecher bestimmt werden.",
+"questions":[
+{"id":"c1-r01-q1","type":"mc","q":"Wodurch werden laut Linguisten die Grenzen einer Sprache bestimmt?","options":["durch Verbote","durch die Praxis der Sprecher","durch Wörterbücher"],"answer":1}]}
+],
+"listening":[
+{"id":"c1-h01","title":"Лекция о литературе","type":"Vortrag","lines":[{"who":"Лектор","ru":"Русская литература девятнадцатого века сформировала не только национальное самосознание, но и мировую традицию романа. Достоевский и Толстой по-разному решали вопрос о соотношении личности и общества.","de":"Die russische Literatur des 19. Jahrhunderts formte nicht nur das nationale Selbstbewusstsein, sondern auch die Weltromantradition. Dostojewski und Tolstoi beantworteten die Frage nach dem Verhältnis von Individuum und Gesellschaft unterschiedlich."}],
+"questions":[
+{"id":"c1-h01-q1","type":"mc","q":"Welche Frage behandelten Dostojewski und Tolstoi unterschiedlich?","options":["Verhältnis von Individuum und Gesellschaft","Rolle der Kirche","Sprachreform"],"answer":0}]}
+],
+"vocab":[
+{"ru":"заимствование","tr":"saimstwawánije","de":"Entlehnung","topic":"Stilistik"},
+{"ru":"норма","tr":"nórma","de":"Norm","topic":"Stilistik"},
+{"ru":"исследование","tr":"isslédawanije","de":"Untersuchung","topic":"Wissenschaft"},
+{"ru":"гипотеза","tr":"gipótesa","de":"Hypothese","topic":"Wissenschaft"},
+{"ru":"соотношение","tr":"saatnaschénije","de":"Verhältnis","topic":"Wissenschaft"},
+{"ru":"самосознание","tr":"samasaznánije","de":"Selbstbewusstsein","topic":"Gesellschaft"}],
+"exercises":[
+{"id":"c1-u01","type":"mc","q":"Was bedeutet „гипотеза“?","options":["Hypothese","Norm","Entlehnung"],"answer":0},
+{"id":"c1-u02","type":"fill","q":"Übersetze: „Untersuchung“","answer":"исследование"}]
+}

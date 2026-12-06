@@ -1,0 +1,15 @@
+{
+"articles":[
+{"id":"lk-01","title":"Москва – столица России","level":"A2","topic":"Geografie",
+"text_ru":"Москва – столица России и самый большой город страны. Здесь живёт более двенадцати миллионов человек. В центре города находится Красная площадь и Кремль. Московское метро известно своими красивыми станциями.",
+"text_de":"Moskau ist die Hauptstadt Russlands und die größte Stadt des Landes. Hier leben mehr als zwölf Millionen Menschen. Im Stadtzentrum liegen der Rote Platz und der Kreml. Die Moskauer Metro ist für ihre schönen Stationen bekannt.",
+"questions":[
+{"id":"lk-01-q1","type":"mc","q":"Was liegt im Zentrum von Moskau?","options":["der Rote Platz und der Kreml","die Eremitage","der Baikalsee"],"answer":0},
+{"id":"lk-01-q2","type":"mc","q":"Wofür ist die Moskauer Metro bekannt?","options":["schnelle Züge","schöne Stationen","günstige Preise"],"answer":1}]},
+{"id":"lk-02","title":"Байкал – самое глубокое озеро","level":"B1","topic":"Geografie",
+"text_ru":"Байкал находится в Сибири и считается самым глубоким озером в мире. Его максимальная глубина составляет более тысячи шестисот метров. В озере живут животные и растения, которых нет больше нигде. Зимой лёд на Байкале становится таким толстым, что по нему можно ездить на машине.",
+"text_de":"Der Baikal liegt in Sibirien und gilt als der tiefste See der Welt. Seine maximale Tiefe beträgt mehr als 1.600 Meter. Im See leben Tiere und Pflanzen, die es sonst nirgendwo gibt. Im Winter wird das Eis so dick, dass man darauf mit dem Auto fahren kann.",
+"questions":[
+{"id":"lk-02-q1","type":"mc","q":"Wo liegt der Baikal?","options":["in Sibirien","im Kaukasus","an der Wolga"],"answer":0},
+{"id":"lk-02-q2","type":"mc","q":"Was ist im Winter möglich?","options":["Autofahren auf dem Eis","Baden","Segeln"],"answer":0}]}
+]}

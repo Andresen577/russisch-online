@@ -1,0 +1,45 @@
+{
+"level":"a2",
+"lessons":[
+{"id":"a2-l01","title":"Вчера и сегодня","title_de":"Die Vergangenheit",
+"goals":["über Vergangenes sprechen","das Präteritum bilden"],
+"vocab":[
+{"ru":"вчера","tr":"wtschirá","de":"gestern","topic":"Zeit"},
+{"ru":"сегодня","tr":"sewódnja","de":"heute","topic":"Zeit"},
+{"ru":"завтра","tr":"záwtra","de":"morgen","topic":"Zeit"},
+{"ru":"ходить","tr":"chadít","de":"gehen","topic":"Verben"},
+{"ru":"работать","tr":"rabótat","de":"arbeiten","topic":"Verben"},
+{"ru":"читать","tr":"tschitát","de":"lesen","topic":"Verben"}],
+"grammar":{"title":"Das Präteritum","text":"Man nimmt den Infinitiv, streicht -ть und hängt -л (männlich), -ла (weiblich), -ло (sächlich) oder -ли (Plural) an.","examples":[{"ru":"Он работал вчера.","de":"Er hat gestern gearbeitet."},{"ru":"Она читала книгу.","de":"Sie las ein Buch."},{"ru":"Мы работали дома.","de":"Wir arbeiteten zu Hause."}]},
+"dialog":[{"who":"Ира","ru":"Что ты делал вчера?","de":"Was hast du gestern gemacht?"},{"who":"Антон","ru":"Я работал, а вечером читал книгу.","de":"Ich habe gearbeitet und abends ein Buch gelesen."}],
+"exercises":[
+{"id":"a2-l01-e1","type":"fill","q":"Ergänze (männlich): Он ___ вчера. (работать)","answer":"работал"},
+{"id":"a2-l01-e2","type":"fill","q":"Ergänze (weiblich): Она ___ книгу. (читать)","answer":"читала"}]}
+],
+"reading":[
+{"id":"a2-r01","title":"Поездка в Санкт-Петербург","type":"Reisebericht",
+"text_ru":"В прошлом году я ездил в Санкт-Петербург. Мы жили в маленькой гостинице у реки. Каждый день мы гуляли по городу и ходили в музеи. Эрмитаж мне очень понравился. Я хочу поехать туда ещё раз.",
+"text_de":"Im letzten Jahr bin ich nach Sankt Petersburg gefahren. Wir wohnten in einem kleinen Hotel am Fluss. Jeden Tag spazierten wir durch die Stadt und gingen in Museen. Die Eremitage hat mir sehr gefallen. Ich möchte noch einmal dorthin fahren.",
+"questions":[
+{"id":"a2-r01-q1","type":"mc","q":"Wo wohnten sie?","options":["in einem Hotel am Fluss","bei Freunden","in einer Ferienwohnung"],"answer":0},
+{"id":"a2-r01-q2","type":"mc","q":"Was hat dem Erzähler besonders gefallen?","options":["das Hotel","die Eremitage","das Essen"],"answer":1}]}
+],
+"listening":[
+{"id":"a2-h01","title":"На вокзале","type":"Dialog","lines":[{"who":"Пассажир","ru":"Скажите, когда отправляется поезд в Москву?","de":"Sagen Sie, wann fährt der Zug nach Moskau ab?"},{"who":"Кассир","ru":"Поезд отправляется в десять часов вечера.","de":"Der Zug fährt um zehn Uhr abends ab."},{"who":"Пассажир","ru":"Один билет, пожалуйста.","de":"Eine Fahrkarte, bitte."}],
+"questions":[
+{"id":"a2-h01-q1","type":"mc","q":"Wann fährt der Zug?","options":["um 10 Uhr morgens","um 10 Uhr abends","um 9 Uhr abends"],"answer":1}]}
+],
+"vocab":[
+{"ru":"билет","tr":"bilét","de":"Fahrkarte","topic":"Reisen"},
+{"ru":"поезд","tr":"póist","de":"Zug","topic":"Reisen"},
+{"ru":"вокзал","tr":"wakzál","de":"Bahnhof","topic":"Reisen"},
+{"ru":"гостиница","tr":"gastínitza","de":"Hotel","topic":"Reisen"},
+{"ru":"магазин","tr":"magasín","de":"Geschäft","topic":"Einkaufen"},
+{"ru":"здоровье","tr":"sdaróvje","de":"Gesundheit","topic":"Gesundheit"},
+{"ru":"болеть","tr":"balét","de":"krank sein / wehtun","topic":"Gesundheit"},
+{"ru":"отдыхать","tr":"atdychát","de":"sich erholen","topic":"Freizeit"}],
+"exercises":[
+{"id":"a2-u01","type":"mc","q":"Was bedeutet „вокзал“?","options":["Flughafen","Bahnhof","Hafen"],"answer":1},
+{"id":"a2-u02","type":"fill","q":"Übersetze: „Fahrkarte“","answer":"билет"},
+{"id":"a2-u03","type":"mc","q":"Was bedeutet „отдыхать“?","options":["arbeiten","sich erholen","lernen"],"answer":1}]
+}

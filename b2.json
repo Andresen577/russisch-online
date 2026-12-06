@@ -1,0 +1,40 @@
+{
+"level":"b2",
+"lessons":[
+{"id":"b2-l01","title":"Дискуссия","title_de":"Argumentieren und Diskutieren",
+"goals":["Argumente strukturieren","Gegenargumente höflich einbringen"],
+"vocab":[
+{"ru":"аргумент","tr":"argumént","de":"Argument","topic":"Diskussion"},
+{"ru":"тем не менее","tr":"tjem nje ménjeje","de":"nichtsdestotrotz","topic":"Diskussion"},
+{"ru":"следовательно","tr":"sléduiuschtschewa","de":"folglich","topic":"Diskussion"},
+{"ru":"в частности","tr":"w tschastnosti","de":"insbesondere","topic":"Diskussion"},
+{"ru":"вопреки","tr":"wapréki","de":"entgegen","topic":"Diskussion"},
+{"ru":"утверждать","tr":"utwerschdát","de":"behaupten","topic":"Diskussion"}],
+"grammar":{"title":"Partizipialkonstruktionen","text":"Partizipien ersetzen Relativsätze und sind typisch für gehobene Texte: „человек, который читает“ wird zu „читающий человек“.","examples":[{"ru":"Студент, читающий книгу, сидит у окна.","de":"Der Student, der ein Buch liest, sitzt am Fenster."},{"ru":"Это решение, принятое вчера.","de":"Das ist die gestern getroffene Entscheidung."}]},
+"dialog":[{"who":"Модератор","ru":"Как вы оцениваете эту реформу?","de":"Wie bewerten Sie diese Reform?"},{"who":"Эксперт","ru":"Реформа необходима, однако её последствия нужно тщательно проанализировать.","de":"Die Reform ist notwendig, ihre Folgen müssen jedoch sorgfältig analysiert werden."}],
+"exercises":[
+{"id":"b2-l01-e1","type":"mc","q":"Was bedeutet „следовательно“?","options":["folglich","entgegen","insbesondere"],"answer":0}]}
+],
+"reading":[
+{"id":"b2-r01","title":"Цифровая экономика","type":"Zeitungstext",
+"text_ru":"Цифровизация меняет структуру рынка труда. Одни профессии исчезают, другие появляются. Эксперты утверждают, что ключевым навыком станет способность быстро переучиваться. Правительства при этом должны создавать условия для непрерывного образования.",
+"text_de":"Die Digitalisierung verändert den Arbeitsmarkt. Manche Berufe verschwinden, andere entstehen. Experten behaupten, dass die Fähigkeit, schnell umzulernen, zur Schlüsselkompetenz wird. Regierungen müssen dafür Bedingungen für lebenslanges Lernen schaffen.",
+"questions":[
+{"id":"b2-r01-q1","type":"mc","q":"Was wird laut Text zur Schlüsselkompetenz?","options":["Programmieren","schnelles Umlernen","Fremdsprachen"],"answer":1}]}
+],
+"listening":[
+{"id":"b2-h01","title":"Интервью об экологии","type":"Interview","lines":[{"who":"Журналист","ru":"Как, по вашему мнению, можно сократить количество отходов?","de":"Wie lässt sich Ihrer Meinung nach die Abfallmenge verringern?"},{"who":"Эколог","ru":"Прежде всего необходимо развивать раздельный сбор и повторное использование материалов.","de":"Zunächst muss man Mülltrennung und die Wiederverwendung von Materialien ausbauen."}],
+"questions":[
+{"id":"b2-h01-q1","type":"mc","q":"Was nennt der Experte als erste Maßnahme?","options":["Mülltrennung und Wiederverwendung","höhere Steuern","Verbote"],"answer":0}]}
+],
+"vocab":[
+{"ru":"экономика","tr":"ekanómika","de":"Wirtschaft","topic":"Wirtschaft"},
+{"ru":"правительство","tr":"prawítjelstwa","de":"Regierung","topic":"Politik"},
+{"ru":"история","tr":"istórija","de":"Geschichte","topic":"Geschichte"},
+{"ru":"культура","tr":"kultúra","de":"Kultur","topic":"Kultur"},
+{"ru":"реформа","tr":"refórma","de":"Reform","topic":"Politik"},
+{"ru":"последствие","tr":"paslédstwije","de":"Folge","topic":"Diskussion"}],
+"exercises":[
+{"id":"b2-u01","type":"mc","q":"Was bedeutet „правительство“?","options":["Regierung","Wirtschaft","Kultur"],"answer":0},
+{"id":"b2-u02","type":"fill","q":"Übersetze: „Wirtschaft“","answer":"экономика"}]
+}
