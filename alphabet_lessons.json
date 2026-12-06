@@ -1,0 +1,16 @@
+{
+  "lessons": [
+    {"id":"alpha-1","title":"Grundlage: А Б В Г Д","goal":"Großbuchstaben und Aussprache","letters":["А","Б","В","Г","Д"]},
+    {"id":"alpha-2","title":"Vokale Е Ё Ю Я","goal":"Halbvokale, Vokalreihen und Konsonantenweichung","letters":["Е","Ё","Ю","Я"]},
+    {"id":"alpha-3","title":"Grundkonsonanten Ж З И Й","goal":"Stimmhaftes Ж, Й und I-Laute","letters":["Ж","З","И","Й"]},
+    {"id":"alpha-4","title":"Familien der Konsonanten К Л М Н","goal":"Lesen und Hören kurzer Wörter","letters":["К","Л","М","Н"]},
+    {"id":"alpha-5","title":"О П Р С Т","goal":"Schriftbild, Aussprache und Wortlesung","letters":["О","П","Р","С","Т"]},
+    {"id":"alpha-6","title":"Аussprache und Betonung У Ф Х","goal":"Wortakzent und Lautform","letters":["У","Ф","Х"]},
+    {"id":"alpha-7","title":"Zischlaute Ц Ч Ш Щ","goal":"Ц Ч Ш Щ unterscheiden","letters":["Ц","Ч","Ш","Щ"]},
+    {"id":"alpha-8","title":"Besonderheiten Ъ Ы Ь","goal":"Hard-, Soft- und I-Lautzeichen","letters":["Ъ","Ы","Ь"]},
+    {"id":"alpha-9","title":"Offenes Э und Rundung","goal":"Э hören, lesen und schreiben","letters":["Э"]},
+    {"id":"alpha-10","title":"Wörter lesen","goal":"Einwortsätze und Alltagswörter","letters":["А","Е","О","У","М","П","Р","С","Т"]},
+    {"id":"alpha-11","title":"Kurze Sätze","goal":"Leseflüssigkeit und Aussprache","letters":["В","Д","К","Н","Б","Л","Х","Я","Й"]},
+    {"id":"alpha-12","title":"Alphabetprüfung","goal":"Alle 33 Buchstaben sicher erkennen","letters":["А","Б","В","Г","Д","Е","Ё","Ж","З","И","Й","К","Л","М","Н","О","П","Р","С","Т","У","Ф","Х","Ц","Ч","Ш","Щ","Ъ","Ы","Ь","Э","Ю","Я"]}
+  ]
+}
