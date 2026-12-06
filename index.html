@@ -28,6 +28,23 @@
   <p>РУССКИЙ ОНЛАЙН · kostenlos für alle · Inhalte KI-gestützt erstellt – Fehler bitte melden.</p>
   <p><a href="#/about">Kontakt</a> · <a href="#/impressum">Impressum</a> · <a href="#/datenschutz">Datenschutz</a></p>
 </footer>
+<script>
+  // Die JSON-Dateien liegen im Repository-Root, app.js fragt sie derzeit unter data/ ab.
+  // Leite nur diese Datenanfragen auf die tatsächlich vorhandenen Root-Dateien um.
+  const originalFetch = window.fetch.bind(window);
+  window.fetch = (input, init) => {
+    if (typeof input === "string") {
+      input = input.replace(/^data\/([^/?]+\.json)(\?[^#]*)?$/, "$1$2");
+    } else if (input instanceof Request) {
+      const url = new URL(input.url);
+      if (/\/data\/[^/]+\.json$/.test(url.pathname)) {
+        url.pathname = url.pathname.replace(/\/data\//, "/");
+        input = new Request(url, input);
+      }
+    }
+    return originalFetch(input, init);
+  };
+</script>
 <script src="app.js"></script>
 </body>
 </html>
